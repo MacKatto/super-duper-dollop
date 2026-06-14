@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"org.example","c":"Die","l":"Die()","u":"%3Cinit%3E()","k":"3"},{"p":"org.example","c":"Die","l":"Die(int)","u":"%3Cinit%3E(int)","k":"3"},{"p":"org.example","c":"Main","l":"Main()","u":"%3Cinit%3E()","k":"3"}];updateSearchResults();
