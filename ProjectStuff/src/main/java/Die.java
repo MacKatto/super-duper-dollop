@@ -1,6 +1,6 @@
-package org.example;
-/**
- * @author pialaddo
+
+///**
+ /* @author pialaddo
  *
  */
 public class Die {
