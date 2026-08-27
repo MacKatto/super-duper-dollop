@@ -33,4 +33,13 @@ private void darkModeToggle(){
 
 public void main() {
     GUIMainScreen cat= new GUIMainScreen();
+
+
+   /*  used to look through available fonts
+   GraphicsEnvironment ge = GraphicsEnvironment.getLocalGraphicsEnvironment();
+    String[] fonts = ge.getAvailableFontFamilyNames();
+    for (String font : fonts) {
+        System.out.println(font);
+    }*/
+
 }
